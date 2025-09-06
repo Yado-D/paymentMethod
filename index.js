@@ -77,7 +77,7 @@ function verifySignature(req, res, next) {
 // --------------------
 // Endpoint: Sync Transactions
 // --------------------
-app.post("/api/transactions/sync", verifySignature, async (req, res) => {
+app.post("/api/transactions/sync", async (req, res) => {
   const { device_id, transactions } = req.body;
 
   if (!device_id || !transactions || !Array.isArray(transactions)) {
